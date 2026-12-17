@@ -6,6 +6,11 @@ int main()
 {
 	int a,b;
 	cin >> a >> b;
+	if(a<=0 || b<=0)
+	{
+		cout << "blad: obie liczby musza byc dodatnie." << endl;
+		return 1;
+	}
 	cout << a << " " << b << endl;
 	return 0;
 }
